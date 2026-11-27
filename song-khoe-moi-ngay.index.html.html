@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sống khỏe mỗi ngày</title>
+<style>
+:root{--green:#3e8b42;--light:#e9f7d8;--pale:#f8fff0;--dark:#244d2b;--line:#b7d98d}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f6fbef;color:#263b28}
+header{background:linear-gradient(135deg,#e0f4c9,#fff);padding:24px 16px;text-align:center;border-bottom:3px solid var(--line)}
+header h1{margin:0;color:var(--dark);font-size:clamp(24px,4vw,38px)}header p{margin:9px 0 0}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:14px;background:#fff;position:sticky;top:0;z-index:2;box-shadow:0 2px 8px #0001}
+nav button{border:1px solid var(--line);border-radius:22px;padding:10px 16px;background:var(--pale);color:var(--dark);font-weight:bold;cursor:pointer}
+nav button:hover,nav button.active{background:var(--green);color:white}
+main{max-width:1000px;margin:auto;padding:20px 15px}
+.page{display:none}.page.active{display:block}
+.hero{background:linear-gradient(135deg,#ddf3c8,#fff);border:2px solid var(--line);border-radius:22px;padding:28px;text-align:center}
+.hero .emoji{font-size:64px}.hero h2{color:var(--dark);font-size:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 3px 10px #355b2610}
+.card h3{color:var(--green);margin-top:0}.card .emoji{font-size:40px}
+ul{line-height:1.8} .back{margin-top:16px;display:inline-block;border:0;background:var(--light);color:var(--dark);padding:10px 14px;border-radius:20px;cursor:pointer;font-weight:bold}
+footer{text-align:center;padding:22px;color:#476b48;border-top:1px solid var(--line);margin-top:25px}
+.tip{background:#f0f9e5;border-left:4px solid var(--green);padding:12px;border-radius:8px}
+</style>
+</head>
+<body>
+<header><h1>🌿 Sống khỏe mỗi ngày 🌿</h1><p>Bắt đầu từ những thói quen nhỏ</p></header>
+<nav aria-label="Điều hướng">
+<button class="active" onclick="showPage('home',this)">🏡 Trang chủ</button>
+<button onclick="showPage('nutrition',this)">🥗 Dinh dưỡng</button>
+<button onclick="showPage('exercise',this)">⚽ Vận động</button>
+<button onclick="showPage('sleep',this)">🌙 Giấc ngủ</button>
+<button onclick="showPage('mental',this)">💚 Tinh thần</button>
+</nav>
+<main>
+<section id="home" class="page active">
+<div class="hero"><div class="emoji">🍎🥬💧</div><h2>Chào mừng đến với Sống khỏe mỗi ngày!</h2><p>Khám phá những cách đơn giản để chăm sóc sức khỏe thể chất và tinh thần.</p></div>
+<div class="cards">
+<div class="card"><div class="emoji">🥗</div><h3>Dinh dưỡng lành mạnh</h3><p>Ăn đa dạng, cân bằng và uống đủ nước.</p><button class="back" onclick="showPage('nutrition')">Khám phá →</button></div>
+<div class="card"><div class="emoji">⚽</div><h3>Vận động mỗi ngày</h3><p>Vận động phù hợp giúp cơ thể linh hoạt.</p><button class="back" onclick="showPage('exercise')">Khám phá →</button></div>
+<div class="card"><div class="emoji">🌙</div><h3>Giấc ngủ khoa học</h3><p>Ngủ đủ và duy trì lịch ngủ ổn định.</p><button class="back" onclick="showPage('sleep')">Khám phá →</button></div>
+<div class="card"><div class="emoji">💚</div><h3>Sức khỏe tinh thần</h3><p>Quan tâm cảm xúc, nghỉ ngơi và kết nối.</p><button class="back" onclick="showPage('mental')">Khám phá →</button></div>
+</div>
+</section>
+<section id="nutrition" class="page">
+<div class="hero"><div class="emoji">🥕🍎🥦</div><h2>Dinh dưỡng lành mạnh</h2><p>Ăn uống cân bằng là một cách chăm sóc cơ thể mỗi ngày.</p></div>
+<div class="cards"><div class="card"><h3>🍽️ Ăn đa dạng</h3><p>Kết hợp nhiều loại thực phẩm như rau củ, trái cây, ngũ cốc, đạm và các nguồn chất béo phù hợp.</p></div><div class="card"><h3>💧 Uống đủ nước</h3><p>Uống nước thường xuyên trong ngày, chú ý hơn khi trời nóng hoặc vận động.</p></div><div class="card"><h3>🍬 Hạn chế đồ ngọt</h3><p>Thưởng thức đồ ngọt vừa phải và ưu tiên bữa ăn, món ăn giàu dinh dưỡng.</p></div></div><p class="tip">💡 Mẹo: Đừng bỏ bữa; hãy chú ý tín hiệu đói, no của cơ thể.</p><button class="back" onclick="showPage('home')">← Về trang chủ</button>
+</section>
+<section id="exercise" class="page">
+<div class="hero"><div class="emoji">🏃⚽</div><h2>Vận động mỗi ngày</h2><p>Chọn hoạt động vui vẻ, an toàn và phù hợp với bản thân.</p></div>
+<div class="cards"><div class="card"><h3>🚶 Đi bộ</h3><p>Đi bộ, dạo quanh khu phố hoặc đi cùng bạn bè nếu có điều kiện.</p></div><div class="card"><h3>🎾 Chơi thể thao</h3><p>Thử cầu lông, bóng đá, bơi lội, đạp xe hoặc môn thể thao mình thích.</p></div><div class="card"><h3>🧘 Vận động phù hợp</h3><p>Giãn cơ nhẹ, nghỉ giải lao khi ngồi lâu và điều chỉnh theo sức khỏe.</p></div></div><p class="tip">💡 Mẹo: Bắt đầu từ những hoạt động dễ duy trì; vui vẻ và an toàn quan trọng hơn thành tích.</p><button class="back" onclick="showPage('home')">← Về trang chủ</button>
+</section>
+<section id="sleep" class="page">
+<div class="hero"><div class="emoji">🌙⭐</div><h2>Giấc ngủ khoa học</h2><p>Giấc ngủ giúp cơ thể nghỉ ngơi và hỗ trợ khả năng học tập, tập trung.</p></div>
+<div class="cards"><div class="card"><h3>⏰ Ngủ đúng giờ</h3><p>Thử giữ giờ đi ngủ và thức dậy ổn định, kể cả những ngày không đi học.</p></div><div class="card"><h3>📵 Hạn chế điện thoại</h3><p>Để thiết bị sang một bên trước giờ ngủ và tạo không gian yên tĩnh.</p></div><div class="card"><h3>😴 Ngủ đủ giấc</h3><p>Thanh thiếu niên thường cần khoảng 8–10 giờ ngủ mỗi đêm.</p></div></div><p class="tip">💡 Mẹo: Có thể đọc sách nhẹ nhàng hoặc nghe âm thanh thư giãn trước khi ngủ.</p><button class="back" onclick="showPage('home')">← Về trang chủ</button>
+</section>
+<section id="mental" class="page">
+<div class="hero"><div class="emoji">💚🌷</div><h2>Sức khỏe tinh thần</h2><p>Chăm sóc cảm xúc cũng quan trọng như chăm sóc sức khỏe thể chất.</p></div>
+<div class="cards"><div class="card"><h3>🗣️ Chia sẻ cảm xúc</h3><p>Trò chuyện với người mình tin tưởng khi vui, buồn hoặc gặp áp lực.</p></div><div class="card"><h3>🌿 Nghỉ ngơi hợp lý</h3><p>Cho bản thân thời gian nghỉ giữa học tập, công việc và các hoạt động.</p></div><div class="card"><h3>🌈 Nuôi dưỡng suy nghĩ tích cực</h3><p>Ghi nhận những điều nhỏ làm mình vui và tập nhìn nhận bản thân bằng sự tử tế.</p></div></div><p class="tip">💡 Mẹo: Nếu cảm xúc khó khăn kéo dài, hãy tìm sự hỗ trợ từ người đáng tin cậy.</p><button class="back" onclick="showPage('home')">← Về trang chủ</button>
+</section>
+</main>
+<footer>🌱 Sống khỏe mỗi ngày — Một thói quen nhỏ, một thay đổi tích cực 🌱<br><small>Website học tập • Nội dung tham khảo, không thay thế tư vấn chuyên môn</small></footer>
+<script>
+function showPage(id,btn){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+ if(btn)btn.classList.add('active');
+ else {let n=document.querySelector('nav button[onclick*="'+id+'"]');if(n)n.classList.add('active');}
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body></html>
